@@ -1,0 +1,15 @@
+html {
+    scroll-padding-top: 6rem;
+}
+
+body {
+    font-family: Verdana, Geneva, sans-serif;
+    color: #333333;
+    background-color: #eef0f1;
+}
+
+h1,
+h2 {
+    font-family: Georgia, "Times New Roman", serif;
+    color: #146574;
+}
