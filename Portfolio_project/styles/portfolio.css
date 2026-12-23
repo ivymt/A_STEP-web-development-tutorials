@@ -13,3 +13,48 @@ h2 {
     font-family: Georgia, "Times New Roman", serif;
     color: #146574;
 }
+
+/* About Page styles */
+ #about {
+  max-width: 1000px;
+  margin: 2rem auto;                /* Centers it and adds space below */
+  padding: 2rem;                    /* Breathing room inside the box */
+  background-color: #ffffff;        /* Distinct white card */
+  border: 1px solid #d1d5db;        /* Subtle square border */
+  border-radius: 0;                 /* Sharp square corners (change to 8px if you prefer slightly rounded) */
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.06);
+}
+ #about h2 {
+  margin-top: 0;
+  margin-bottom: 1.5rem;
+}
+.about-container {
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  align-items: center;      /* Vertically centers text with the image */
+  gap: 2rem;                /* Space between the photo and text */
+  margin-top: 1.5rem;
+}
+
+.about-image img {
+  width: 280px;             /* Adjust size as needed */
+  height: 400px;
+  object-fit: cover;        /* Keeps the photo from stretching or squishing */
+  margin: 0 auto;    
+  padding: 10px;           /* Use 50% if you prefer a circular portrait */
+  border-radius: 12px; 
+  display: block;           /* Centers the image horizontally */
+}
+
+.about-text {
+  flex: 1;                  /* Lets the text fill the remaining width */
+  line-height: 1.6;
+}
+
+/* Stack vertically on mobile screens */
+@media (max-width: 768px) {
+  .about-container {
+    flex-direction: column;
+    text-align: center;
+  }
+}
