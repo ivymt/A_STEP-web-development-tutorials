@@ -17,8 +17,8 @@ h2 {
 /* About Page styles */
  #about {
   max-width: 1000px;
-  margin: 2rem auto;                /* Centers it and adds space below */
-  padding: 2rem;                    /* Breathing room inside the box */
+  margin: 1rem auto;                /* Centers it and adds space below */
+  padding: 1rem;                    /* Breathing room inside the box */
   background-color: #ffffff;        /* Distinct white card */
   border: 1px solid #d1d5db;        /* Subtle square border */
   border-radius: 0;                 /* Sharp square corners (change to 8px if you prefer slightly rounded) */
