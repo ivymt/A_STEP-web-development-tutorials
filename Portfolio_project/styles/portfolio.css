@@ -27,6 +27,7 @@ h2 {
  #about h2 {
   margin-top: 0;
   margin-bottom: 1.5rem;
+  
 }
 .about-container {
   display: grid;
@@ -34,6 +35,21 @@ h2 {
   align-items: center;      /* Vertically centers text with the image */
   gap: 2rem;                /* Space between the photo and text */
   margin-top: 1.5rem;
+}
+/* Match the exact width and centering of #about */
+#skills {
+  max-width: 1000px;
+  margin: 2rem auto;    /* Centers #skills directly underneath #about */
+  padding: 0;           /* Keeps the outer edges flush with #about */
+}
+
+/* Override Bootstrap's card-title color if you still need it */
+#skills .card-title {
+  color: #146574;
+}
+a:hover{
+  color: #146574;
+  text-decoration: underline;
 }
 
 .about-image img {
@@ -50,6 +66,8 @@ h2 {
   flex: 1;                  /* Lets the text fill the remaining width */
   line-height: 1.6;
 }
+
+
 
 /* Stack vertically on mobile screens */
 @media (max-width: 768px) {
