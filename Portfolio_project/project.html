@@ -15,7 +15,7 @@
         <div class="logo"><img src="images/logo7.png" alt="Ivy Mutodi"></div>
         <div class="container-fluid">
             
-            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#NAvigationMenu">
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#NavigationMenu">
                 <span class="navbar-toggler-icon"></span>
             </button>
             <div class="collapse navbar-collapse" id="NavigationMenu">
@@ -26,9 +26,7 @@
                     <a class="nav-link" href="experience.html">Experience</a>
                     <a class="nav-link active" href="project.html">Projects</a>
                     <a class="nav-link" href="contact.html">Contact</a>
-                    
-                    
-                    
+                                       
                 </div>
             </div>
         </div>
@@ -39,28 +37,42 @@
       <div class="projects-grid">
 
         <!-- Project 1 -->
-        <article class="project-card">
-          <h3>Early Student Academic Risk Prediction</h3>
-          <p>Evaluated interpretable ML models (Logistic Regression, Decision Tree, Random Forest) on Blackboard and EduCode behavioral data to identify at-risk students early.</p>
-          <p class="tech-stack"><strong>Tools:</strong> Python, Scikit-learn, Streamlit</p>
+        <article class="card h-100 ">
+          <h4>Early Student Academic Risk Prediction</h4>
+          <p>I collected, cleaned, and analyzed four academic performance datasets, three from Kaggle and one from UCI machine learning repository to investigate behavioral trends and factors influencing student outcomes.
+             My role involved performing end-to-end exploratory data analysis (EDA), handling missing values, standardizing variables, and building predictive and clustering models in Python (Pandas, Scikit-learn).
+             I also used SHAP and LIME to interpret key drivers and built an interactive Streamlit dashboard to present the analytical findings clearly.</p>
+          <p class="tech-stack"><strong>Tools:</strong> Python, Scikit-learn, Streamlit, Git& GitHub, VS Code</p>
           <div class="project-links">
-            <a href="https://github.com/yourusername/project1" target="_blank">GitHub Repo</a>
-            <a href="#" target="_blank">Live Demo</a>
+            <a href="https://github.com/yourusername/project1" target="_blank">GitHub Repo</a> <br>
+            <a href="https://educode-predict.onrender.com/" target="_blank">Project Link</a>
           </div>
         </article>
 
         <!-- Project 2 -->
-        <article class="project-card">
-          <h3>NLP Text Classification</h3>
-          <p>End-to-end text classification pipeline featuring preprocessing, class imbalance handling, and fixed-seed evaluation on a Kaggle dataset.</p>
+        <article class=" card h-100">
+          <h4>NLP Text Classification</h4>
+          <p>This project presents a multi-class natural language processing project that aims to automatically classify user-generated social media posts into seven mental health categories-normal, depression, anxiety, stress, suicidal, bipolar disorder, and personality disorder - as a scalable way to support early detection where stigma discourages seeking professional help.
+             Using a stratified sample of 7,000 English posts drawn from the imbalanced 53,000-row Kaggle Sentiment Analysis for Mental Health dataset (where Normal and Depression make up roughly 60% of the data and Personality disorder only 2.3%), the methodology compares a scikit-learn TF-IDF and Logistic Regression baseline against a fine-tuned BERT-base transformer implemented via Hugging Face.
+             Each model uses a tailored preprocessing pipeline: standard cleaning with negation preservation and POS-tagged lemmatization for the baseline, and minimalist lowercasing and URL removal to retain contextual richness for BERT's WordPiece tokenizer. Finally, models are trained on an 80/20 split with a fixed random seed (42) and evaluated primarily using Macro-F1 score,
+             supported by Weighted Cross-Entropy Loss during BERT fine-tuning, per-class precision/recall/F1 reports, and a confusion matrix to inspect label overlap between conditions such as anxiety and depression.</p>
           <p class="tech-stack"><strong>Tools:</strong> Python, NLP, Jupyter Notebook</p>
           <div class="project-links">
-            <a href="https://github.com/yourusername/project2" target="_blank">GitHub Repo</a>
+            <a href="https://github.com/ivymt/NLP_Project-Sentiment-Analysis-" target="_blank">GitHub Repo</a>
           </div>
         </article>
 
         <!-- Project 3 -->
-        <article class="project-card">
+        <article class="card h-100">
+          <h3>Interactive Analytical Dashboard</h3>
+          <p>Designed a Power BI dashboard integrating dataset context, narrative framing, and inference probability distributions for clear stakeholder reporting.</p>
+          <p class="tech-stack"><strong>Tools:</strong> Power BI, Data Visualization</p>
+          <div class="project-links">
+            <a href="#" target="_blank">View Report</a>
+          </div>
+        </article>
+
+        <article class="card h-100">
           <h3>Interactive Analytical Dashboard</h3>
           <p>Designed a Power BI dashboard integrating dataset context, narrative framing, and inference probability distributions for clear stakeholder reporting.</p>
           <p class="tech-stack"><strong>Tools:</strong> Power BI, Data Visualization</p>
@@ -74,7 +86,9 @@
     </main>
 
  </body>
-<footer>
+ 
+ <footer class="text-center border-top mt-4 pt-3">
     <p>&copy; 2026 Ivy Mutodi. All rights reserved.</p>
   </footer>
+
 </html>   
