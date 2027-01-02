@@ -79,3 +79,93 @@ a:hover{
     text-align: center;
   }
 }
+
+/* 1. Wider container with minimal side space */
+#projects {
+  width: 94%;
+  max-width: 1300px;
+  margin: 2rem auto;
+  padding: 0;
+}
+
+#projects h2 {
+  color: #146574;
+  margin-bottom: 1.5rem;
+}
+
+/* 2. Space between each project card */
+.projects-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+/* 3. Target your exact <article class="card h-100"> */
+#projects .card {
+  background-color: #ffffff;
+  border: 1px solid #d1d5db;
+  border-left: 5px solid #146574;
+  border-radius: 8px;
+  padding: 1.5rem 1.75rem;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.05);
+}
+
+/* 4. Color both h3 (Projects 3 & 4) and h4 (Projects 1 & 2) consistently */
+#projects .card h3,
+#projects .card h4 {
+  color: #146574;
+  margin-top: 0;
+  margin-bottom: 0.5rem;
+  font-size: 1.35rem;
+  font-weight: 600;
+}
+
+/* 5. Style the contributor subtitle on Project 4 */
+#projects .card h5 {
+  color: #4b5563;
+  font-size: 0.95rem;
+  font-weight: 500;
+  margin-top: 0;
+  margin-bottom: 0.75rem;
+}
+
+/* 6. Paragraph spacing and readability */
+#projects .card p {
+  line-height: 1.65;
+  color: #333333;
+  margin-bottom: 0.85rem;
+}
+
+#projects .card p.tech-stack {
+  font-size: 0.95rem;
+  color: #4b5563;
+  margin-bottom: 1rem;
+}
+
+/* 7. Side-by-side button links (removes the vertical break from <br>) */
+#projects .project-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-top: 0.5rem;
+}
+
+#projects .project-links br {
+  display: none;
+}
+
+#projects .project-links a {
+  display: inline-block;
+  padding: 0.45rem 1rem;
+  background-color: #146574;
+  color: #ffffff;
+  text-decoration: none;
+  border-radius: 5px;
+  font-size: 0.9rem;
+  font-weight: 500;
+  transition: background-color 0.2s ease;
+}
+
+#projects .project-links a:hover {
+  background-color: #0e4a55;
+}
